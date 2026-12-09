@@ -1,0 +1,9 @@
+Priya Sharma
+priya.sharma@example.com | +1 415 555 0101
+Summary
+Data scientist with 6 years of experience in NLP and machine learning.
+Experience
+Senior Data Scientist, TextAI (2019 - Present): built text classification and named entity recognition models with PyTorch and transformers, deployed on AWS SageMaker. Used Python, pandas, scikit-learn and SQL daily.
+Education
+M.S. in Computer Science, Stanford University
+Skills: Python, PyTorch, NLP, BERT, pandas, scikit-learn, SQL, AWS, Docker

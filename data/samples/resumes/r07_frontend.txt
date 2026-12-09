@@ -1,0 +1,8 @@
+Sofia Rossi
+sofia.rossi@example.com | 202-555-0107
+Front-end developer with 4 years of experience crafting responsive interfaces.
+Experience
+Front-End Developer, DesignHub (2020 - 2024): React, JavaScript, HTML, CSS, Figma designs, Git, unit testing with Jest.
+Education
+B.A. in Computer Science
+Skills: JavaScript, React, HTML, CSS, Git, Figma, teamwork

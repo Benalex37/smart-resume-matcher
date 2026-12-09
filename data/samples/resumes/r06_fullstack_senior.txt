@@ -1,0 +1,8 @@
+Liam O'Connor
+liam.oconnor@example.com | 503-555-0106
+Full-stack developer with 7 years of experience.
+Experience
+Senior Web Developer, ShopNow (2017 - Present): React, TypeScript and Node.js front ends and REST APIs backed by PostgreSQL. Docker, CI/CD with GitHub Actions, agile team lead.
+Education
+B.S. in Software Engineering
+Skills: JavaScript, TypeScript, React, Node.js, HTML, CSS, PostgreSQL, Docker, Git, agile

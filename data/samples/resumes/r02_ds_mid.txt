@@ -1,0 +1,8 @@
+Daniel Okafor
+daniel.okafor@example.com | 312-555-0102
+Data scientist, 4 years of experience in predictive modeling.
+Experience
+Data Scientist, RetailCo (2020 - 2024): machine learning for demand forecasting using Python, pandas, scikit-learn, TensorFlow and SQL. Presented insights to stakeholders.
+Education
+B.Sc. in Statistics, University of Illinois
+Skills: Python, TensorFlow, scikit-learn, pandas, SQL, statistics, data visualization

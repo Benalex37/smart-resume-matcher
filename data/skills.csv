@@ -1,0 +1,200 @@
+skill,category,aliases
+python,programming,py
+java,programming,
+javascript,programming,js|ecmascript
+typescript,programming,ts
+c++,programming,cpp
+c#,programming,csharp
+c,programming,
+go,programming,golang
+rust,programming,
+ruby,programming,
+php,programming,
+swift,programming,
+kotlin,programming,
+scala,programming,
+r,programming,r language
+matlab,programming,
+bash,programming,shell scripting|shell
+sql,programming,
+html,programming,html5
+css,programming,css3
+react,web,reactjs|react.js
+angular,web,angularjs
+vue,web,vuejs|vue.js
+node.js,web,nodejs|node
+express,web,expressjs
+django,web,
+flask,web,
+fastapi,web,
+spring boot,web,springboot|spring
+rest api,web,rest|restful api|restful apis|rest apis
+graphql,web,
+machine learning,ml,ml
+deep learning,ml,dl
+natural language processing,ml,nlp
+computer vision,ml,
+reinforcement learning,ml,rl
+neural networks,ml,neural network
+convolutional neural networks,ml,cnn|cnns
+recurrent neural networks,ml,rnn|rnns
+lstm,ml,
+transformers,ml,transformer models
+bert,ml,
+gpt,ml,
+large language models,ml,llm|llms
+generative ai,ml,genai|gen ai
+rag,ml,retrieval augmented generation
+prompt engineering,ml,
+tensorflow,ml,
+pytorch,ml,torch
+keras,ml,
+scikit-learn,ml,sklearn|scikit learn
+xgboost,ml,
+lightgbm,ml,
+hugging face,ml,huggingface
+spacy,ml,
+nltk,ml,
+opencv,ml,
+yolo,ml,
+sentence-transformers,ml,sentence transformers
+word embeddings,ml,word2vec|embeddings
+text classification,ml,
+named entity recognition,ml,ner
+sentiment analysis,ml,
+topic modeling,ml,lda
+recommendation systems,ml,recommender systems|recommendation engine
+time series,ml,time series forecasting
+anomaly detection,ml,
+feature engineering,ml,
+hyperparameter tuning,ml,
+model deployment,ml,
+mlops,ml,
+ocr,ml,optical character recognition
+tesseract,ml,
+random forest,ml,
+decision trees,ml,
+linear regression,ml,
+logistic regression,ml,
+clustering,ml,k-means|kmeans
+svm,ml,support vector machine|support vector machines
+pandas,data,
+numpy,data,
+scipy,data,
+matplotlib,data,
+seaborn,data,
+plotly,data,
+data analysis,data,data analytics
+data visualization,data,
+data cleaning,data,data wrangling|data preprocessing
+data mining,data,
+data engineering,data,
+etl,data,
+statistics,data,statistical analysis
+hypothesis testing,data,
+a/b testing,data,ab testing
+excel,data,microsoft excel
+tableau,data,
+power bi,data,powerbi
+looker,data,
+spark,data,apache spark|pyspark
+hadoop,data,
+kafka,data,apache kafka
+airflow,data,apache airflow
+dbt,data,
+snowflake,data,
+bigquery,data,
+hive,data,
+mysql,database,
+postgresql,database,postgres
+sqlite,database,
+mongodb,database,mongo
+redis,database,
+cassandra,database,
+elasticsearch,database,elastic search
+oracle,database,oracle db
+nosql,database,
+aws,cloud,amazon web services
+azure,cloud,microsoft azure
+gcp,cloud,google cloud|google cloud platform
+ec2,cloud,
+s3,cloud,
+lambda,cloud,aws lambda
+sagemaker,cloud,
+azure ml,cloud,azure machine learning
+vertex ai,cloud,
+serverless,cloud,
+docker,devops,
+kubernetes,devops,k8s
+terraform,devops,
+ansible,devops,
+jenkins,devops,
+ci/cd,devops,cicd|continuous integration
+github actions,devops,
+linux,devops,unix
+nginx,devops,
+prometheus,devops,
+grafana,devops,
+microservices,devops,microservice architecture
+git,tools,
+github,tools,
+gitlab,tools,
+jira,tools,
+jupyter,tools,jupyter notebook|jupyter notebooks
+vs code,tools,visual studio code
+postman,tools,
+streamlit,tools,
+gradio,tools,
+selenium,tools,
+pytest,tools,unit testing
+junit,tools,
+agile,tools,scrum
+object-oriented programming,tools,oop|object oriented programming
+data structures,tools,data structures and algorithms|dsa
+algorithms,tools,
+system design,tools,
+multithreading,tools,concurrency
+android,mobile,
+ios,mobile,
+flutter,mobile,
+react native,mobile,
+unity,mobile,
+figma,design,
+ui/ux,design,ux design|ui design
+photoshop,design,
+product management,business,
+project management,business,
+communication,soft,communication skills
+leadership,soft,team leadership
+teamwork,soft,collaboration
+problem solving,soft,problem-solving
+mentoring,soft,
+stakeholder management,business,
+cybersecurity,security,information security
+penetration testing,security,pentesting
+encryption,security,
+oauth,security,
+blockchain,other,
+solidity,other,
+embedded systems,other,
+iot,other,internet of things
+robotics,other,
+ros,other,
+pyspark,data,
+etl pipelines,data,data pipelines
+web scraping,data,scraping|beautifulsoup
+beautifulsoup,data,bs4
+sas,data,
+spss,data,
+stata,data,
+power query,data,
+mlflow,ml,
+weights & biases,ml,wandb
+onnx,ml,
+cuda,ml,
+gans,ml,generative adversarial networks
+autoencoders,ml,
+transfer learning,ml,
+fine-tuning,ml,fine tuning
+vector databases,ml,faiss|pinecone|chroma
+langchain,ml,

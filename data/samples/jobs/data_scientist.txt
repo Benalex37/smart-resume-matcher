@@ -1,0 +1,4 @@
+Data Scientist - NLP
+We are looking for a Data Scientist with 3+ years of experience to build natural language processing models.
+Responsibilities: develop machine learning and deep learning models for text classification and named entity recognition, run data analysis, deploy models to production.
+Requirements: Python, pandas, scikit-learn, PyTorch or TensorFlow, SQL, NLP, transformers, and experience with AWS. Good communication skills.

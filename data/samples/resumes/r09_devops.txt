@@ -1,0 +1,8 @@
+Elena Petrova
+elena.petrova@example.com | 415-555-0109
+DevOps engineer with 6 years of experience in cloud infrastructure.
+Experience
+DevOps Engineer, InfraCorp (2018 - 2024): Kubernetes, Docker, Terraform, Jenkins CI/CD, AWS, Linux, Prometheus and Grafana monitoring, Bash scripting.
+Education
+B.Eng. in Information Technology
+Skills: AWS, Docker, Kubernetes, Terraform, Linux, CI/CD, Git, Python

@@ -1,0 +1,8 @@
+Noah Williams
+noah.williams@example.com | 617-555-0108
+Backend developer with 3 years of experience.
+Experience
+Backend Developer, CloudApps (2021 - 2024): Django and Flask REST APIs, PostgreSQL, Docker, Git, some JavaScript.
+Education
+B.S. in Computer Science
+Skills: Python, Django, Flask, PostgreSQL, Docker, Git, REST API

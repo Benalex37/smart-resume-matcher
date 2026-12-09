@@ -1,0 +1,4 @@
+Full-Stack Web Developer
+We need a Full-Stack Web Developer with 4+ years of experience building modern web applications.
+Responsibilities: build responsive front-end interfaces and REST APIs, work with databases, write tests, deploy with CI/CD.
+Requirements: JavaScript, TypeScript, React, Node.js, HTML, CSS, PostgreSQL, Docker, Git, and agile teamwork.

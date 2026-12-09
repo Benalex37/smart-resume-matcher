@@ -1,0 +1,8 @@
+Carlos Mendez
+carlos.mendez@example.com | 305-555-0104
+Recent graduate with 1 year of experience in machine learning projects.
+Experience
+ML Intern, StartupX (2023 - 2024): trained neural networks with Keras and TensorFlow, cleaned data with pandas and NumPy.
+Education
+B.Tech in Computer Science
+Skills: Python, Keras, TensorFlow, numpy, pandas, SQL

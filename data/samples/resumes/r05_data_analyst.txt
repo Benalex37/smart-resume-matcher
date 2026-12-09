@@ -1,0 +1,8 @@
+Aisha Khan
+aisha.khan@example.com | 646-555-0105
+Data analyst with 5 years of experience in reporting and dashboards.
+Experience
+Data Analyst, FinServe (2019 - 2024): SQL queries, Excel models, Tableau and Power BI dashboards, data analysis and A/B testing. Some Python scripting.
+Education
+B.A. in Economics
+Skills: SQL, Excel, Tableau, Power BI, statistics, Python, communication

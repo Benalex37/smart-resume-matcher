@@ -1,0 +1,8 @@
+Mei Lin
+mei.lin@example.com | 206-555-0103
+NLP engineer with 5 years of experience building language models.
+Experience
+NLP Engineer, VoiceLabs (2019 - 2024): fine-tuned BERT and GPT based large language models, sentiment analysis, sentence transformers, Hugging Face, spaCy and PyTorch. Deployed models on AWS.
+Education
+M.Sc. in Computational Linguistics
+Skills: Python, PyTorch, spaCy, transformers, NLP, Hugging Face, AWS, Git
