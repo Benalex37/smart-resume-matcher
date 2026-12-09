@@ -91,7 +91,7 @@ def _ocr_pdf_page(data: bytes, page_index: int) -> str:
 
         images = convert_from_bytes(
             data,
-            dpi=250,
+            dpi=150,
             first_page=page_index + 1,
             last_page=page_index + 1,
             poppler_path=_POPPLER,

@@ -52,6 +52,11 @@ else:
 # ------------------------------------------------------------------ inputs ---
 st.title("📄 Smart Resume Matcher")
 st.write("Upload resumes and a job description. Candidates are ranked by fit, with an explanation.")
+st.caption("🔒 Privacy: files are processed in memory and not stored, but this is a public demo. "
+           "Please use sample or fake resumes, not real personal data.")
+
+MAX_RESUMES = 10     # keeps memory use low on free hosting
+MAX_FILE_MB = 5
 
 left, right = st.columns(2)
 with left:
@@ -77,6 +82,10 @@ run = st.button("Rank resumes", type="primary", disabled=sum(weights.values()) =
 if run:
     if not uploads:
         st.warning("Please upload at least one resume.")
+    elif len(uploads) > MAX_RESUMES:
+        st.warning(f"Please upload at most {MAX_RESUMES} resumes at a time.")
+    elif any(f.size > MAX_FILE_MB * 1024 * 1024 for f in uploads):
+        st.warning(f"Each file must be smaller than {MAX_FILE_MB} MB.")
     elif not job_text.strip():
         st.warning("Please provide a job description.")
     else:
