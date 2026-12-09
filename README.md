@@ -2,6 +2,8 @@
 
 **Live demo: https://smart-resume-matcher-tajiybvkfeamna5boluddy.streamlit.app/**
 
+**In short:** give it a pile of resumes and a job description, and it tells you who fits best and why. It reads any resume format (even scans), compares the meaning of each resume with the job, checks the required skills and experience, then ranks the candidates with a clear explanation for each.
+
 Upload several resumes (PDF, DOCX or scanned images) plus one job description. The app **ranks the candidates by how well they fit the job and explains why**, in plain English.
 
 It combines three areas of AI in one pipeline: **OCR** (reading scanned documents), **NLP** (understanding text and pulling out facts) and **Deep Learning** (sentence embeddings that capture meaning).
@@ -104,20 +106,6 @@ The method was tested on 12 fake resumes against 2 job descriptions, with hand-l
 | Evaluation | scikit-learn (TF-IDF baseline), custom Precision@k and nDCG |
 | Testing | pytest |
 
-## Project structure
-
-```
-app.py                Streamlit web interface
-src/extract.py        text extraction + OCR fallback
-src/preprocess.py     text cleaning
-src/nlp.py            name, email, phone, skills, education, experience
-src/matcher.py        scoring, ranking and explanations
-src/evaluate.py       TF-IDF vs transformer evaluation
-data/skills.csv       ~200 skills with aliases (easy to extend)
-data/samples/         fake resumes, job descriptions, relevance labels
-tests/                tests for extraction, skill matching and scoring
-```
-
 ## Limitations
 
 - Name, education and experience extraction use simple rules and can miss unusual resume layouts (for example heavily designed two-column PDFs).
@@ -136,4 +124,4 @@ tests/                tests for extraction, skill matching and scoring
 
 ## Screenshots
 
-_Add screenshots here._
+![Smart Resume Matcher app](docs/screenshot.png)
